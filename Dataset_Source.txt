@@ -1,0 +1,20 @@
+
+BIOLOGICAL DATASET SOURCE
+
+Dataset Name: Breast Cancer Relapse-Free Survival
+
+Accession Number: GSE2034
+
+Repository: NCBI Gene Expression Omnibus (GEO)
+
+Organism: Homo sapiens
+
+Dataset Type: Gene Expression Profiling
+
+OFFICIAL DATASET PAGE:
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE2034
+
+DIRECT DATA ACCESS:
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE2nnn/GSE2034/matrix/GSE2034_series_matrix.txt.gz
+
+Dataset selected for academic and bioinformatics research purposes.
