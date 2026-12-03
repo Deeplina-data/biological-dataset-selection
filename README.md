@@ -9,17 +9,25 @@ This project focuses on selecting and documenting a publicly available biologica
 Dataset Information
 
 Dataset Name: Breast Cancer Relapse-Free Survival
+
 Accession Number: GSE2034
+
 Source: NCBI Gene Expression Omnibus (GEO)
+
 Organism: Homo sapiens
+
 Data Type: Gene Expression Profiling
+
 Technology: Affymetrix Human Genome U133A Microarray
 
 Dataset Size
 
 286 patient samples
+
 22,283 gene expression probes
+
 180 patients without distant relapse
+
 106 patients who developed distant metastasis
 
 Research Question
@@ -29,9 +37,13 @@ Can gene expression patterns help identify genes associated with distant metasta
 Potential Applications
 
 Gene expression analysis
+
 Identification of potential biomarkers
+
 Understanding breast cancer progression
+
 Comparative gene expression analysis
+
 Computational cancer research
 
 Dataset Access
